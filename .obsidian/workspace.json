@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SOFR-Wiki/Arcymagowie Thaloriańscy.md",
-                "mode": "source",
+                "file": "SOFR-Wiki/Strona główna.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Arcymagowie Thaloriańscy"
+              "title": "Strona główna"
             }
           }
         ]
@@ -188,6 +188,7 @@
   },
   "active": "fbcc6a26c9a4918d",
   "lastOpenFiles": [
+    "SOFR-Wiki/Arcymagowie Thaloriańscy.md",
     "SOFR-Wiki/sesja 71, 72, 73, 74.md",
     "SOFR-Wiki/sesja 69, 70, 71.md",
     "SOFR-Wiki/sesja 67, 68.md",
@@ -212,7 +213,6 @@
     "SOFR-Wiki/Magnificent Christopher, the Divergent Skies.md",
     "SOFR-Wiki/Magino Ursus.md",
     "SOFR-Wiki/Laffori.md",
-    "SOFR-Wiki/Kreacja.md",
-    "SOFR-Wiki/Interiction.md"
+    "SOFR-Wiki/Kreacja.md"
   ]
 }
