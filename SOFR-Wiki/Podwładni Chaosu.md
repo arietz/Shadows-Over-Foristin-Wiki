@@ -1,4 +1,4 @@
 [Lokaj](Fawdon.md)
 [[Chaos]]
-[[Sprzątaczka]]
+[[Zdeformowana]] alias Sprzątaczka
 [[Sędzia]]

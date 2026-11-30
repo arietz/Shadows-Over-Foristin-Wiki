@@ -1,3 +1,3 @@
 [[Lysedal]]
-[[Shiver - Miasto]]
+[[Shiver (Miasto)]]
 [[Neudola]]
