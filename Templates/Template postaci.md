@@ -1,31 +1,39 @@
+---
+aliases:
+status:
+pochodzenie:
+rola:
+frakcje:
+---
 # Pseudonim / Imię i Nazwisko (pseudonim jeśli istnieje)
 > Cytat
 > \- postać robiąca cytat
-## Dane osobowe:
-- **Imię i nazwisko:** Prawdziwe imię i nazwisko
-- **Wiek:** 
-- **Profesja:** 
-- **Klasa:** (Jeśli brak to piszemy: Cywil)
+
+# Abstrakt
+Szybki i krótki opis wyglądu, zachowania i osobowości. 
+
+## Dane osobowe
+- **Status:** czy żyje itd.
+- **Imię i nazwisko:** Prawdziwe imię i nazwisko (jeśli nie ma pseudonimu, usunąć)
+- **Data urodzenia:** 
+- **Rola/archetyp:** 
 - **Pochodzenie:** 
-- **Frakcje:** 
-## Wygląd
-Opis wyglądu (ubrania, włosy, akcesoria itp.)
-## Osobowość
-Opis osobowości
+
+## Wygląd i osobowość
+Opis wyglądu (ubrania, włosy, akcesoria itp.) i osobowości
+
 ## Cele i motywacje
 Znane cele i motywacje stojące za akcjami postaci
-## Wyposażenie
-Wyposażenie postaci (bronie, magiczne przedmioty, pancerz, itp.)
-## Umiejętności specjalne
-Dodatkowe umiejętności niezwiązane z magicznymi przedmiotami
-## Relacje
-Stosunki wobec graczy i innych postaci/frakcji
-## Wydarzenia
-- Story Arc
-	- Wydarzenie
+
+## Wyposażenie i specjalne umiejętności
+Wyposażenie postaci (bronie, magiczne przedmioty, pancerz, itp.) oraz dodatkowe umiejętności niezwiązane z magicznymi przedmiotami
+
+## Powiązane postacie/frakcje
+Powiązanie z innymi postaci/frakcji
+
 ## Przeszłość
 Przeszłość postaci
-## Ciekawostki
+
+## Ciekawostki i powiązane utwory
 Koncept postaci, nawiązania
-##### **Powiązane soundtracki**  
 - Miejsce/wydarzenie - Link do soundtracku
