@@ -1,0 +1,7 @@
+extends: default
+configuration:
+  pageTitle: SOFR Wiki
+  baseUrl: arietz.github.io/Shadows-Over-Foristin-Wiki
+  ignorePatterns:
+    - Templates
+    - .obsidian
