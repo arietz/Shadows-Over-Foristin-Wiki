@@ -142,8 +142,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "6c539f9d7292253c",
@@ -238,26 +237,27 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "29d9b2972355d357",
+  "active": "f874ce61828efc42",
   "lastOpenFiles": [
+    "SOFR-Wiki/statblock",
     "Templates/gemini-code-1796650021801.md",
     "Templates/Template postaci.md",
+    "SOFR-Wiki/Strona główna.md",
     "Nazwa Miasta.md",
     "Templates/Template miejsca.md",
     "SOFR-Wiki/Shepherd.md",
     "SOFR-Wiki/Shiver (Miasto).md",
     "SOFR-Wiki/Black Citadel.md",
-    "SOFR-Wiki/Strona główna.md",
     "SOFR-Wiki/Jaskinia obok Foristin.md",
     "SOFR-Wiki/Posterunek Cytadeli w Haqlabjah.md",
     "SOFR-Wiki/Imperium centralne.md",
@@ -274,7 +274,6 @@
     "SOFR-Wiki/sesja 69, 70, 71.md",
     "SOFR-Wiki/sesja 67, 68.md",
     "SOFR-Wiki/sesja 64, 65, 66.md",
-    "SOFR-Wiki/sesja 63.md",
-    "SOFR-Wiki/sesja 61, 62.md"
+    "SOFR-Wiki/sesja 63.md"
   ]
 }

@@ -9,15 +9,12 @@ frakcje:
 > Cytat
 > \- postać robiąca cytat
 
-# Abstrakt
+# Streszczenie
 Szybki i krótki opis wyglądu, zachowania i osobowości. 
 
 ## Dane osobowe
-- **Status:** czy żyje itd.
-- **Imię i nazwisko:** Prawdziwe imię i nazwisko (jeśli nie ma pseudonimu, usunąć)
-- **Data urodzenia:** 
-- **Rola/archetyp:** 
-- **Pochodzenie:** 
+- **Data lub rok urodzenia:** 
+- **Data śmierci:** 
 
 ## Wygląd i osobowość
 Opis wyglądu (ubrania, włosy, akcesoria itp.) i osobowości
@@ -25,15 +22,18 @@ Opis wyglądu (ubrania, włosy, akcesoria itp.) i osobowości
 ## Cele i motywacje
 Znane cele i motywacje stojące za akcjami postaci
 
-## Wyposażenie i specjalne umiejętności
-Wyposażenie postaci (bronie, magiczne przedmioty, pancerz, itp.) oraz dodatkowe umiejętności niezwiązane z magicznymi przedmiotami
-
 ## Powiązane postacie/frakcje
 Powiązanie z innymi postaci/frakcji
 
-## Przeszłość
+## Wyposażenie i specjalne umiejętności
+Wyposażenie postaci (bronie, magiczne przedmioty, pancerz, itp.) oraz dodatkowe umiejętności niezwiązane z magicznymi przedmiotami
+
+## Statblock
+Tylko jeżeli istnieje
+
+## Tło postaci
 Przeszłość postaci
 
-## Ciekawostki i powiązane utwory
+## Trivia
 Koncept postaci, nawiązania
 - Miejsce/wydarzenie - Link do soundtracku
