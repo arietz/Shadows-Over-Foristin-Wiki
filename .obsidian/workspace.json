@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SOFR-Wiki/Flask of Life Essence.md",
+                "file": "SOFR-Wiki/Postacie/Anis.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Flask of Life Essence"
+              "title": "Anis"
             }
           },
           {
@@ -60,7 +60,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       },
       {
         "id": "0f2593e5c3ebd4b4",
@@ -247,8 +247,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7c7c2a9928fc260a",
+  "active": "f874ce61828efc42",
   "lastOpenFiles": [
+    "SOFR-Wiki/Postacie/Arbiter Hein.md",
+    "SOFR-Wiki/Postacie/Anis.md",
+    "SOFR-Wiki/Lokacje/13 Wysp.md",
+    "SOFR-Wiki/Postacie",
+    "SOFR-Wiki/Flask of Life Essence.md",
+    "SOFR-Wiki/Lokacje",
     "SOFR-Wiki/Mace of The Holy Alliance.md",
     "SOFR-Wiki/Shepherd.md",
     "Templates/Template postaci.md",
@@ -271,10 +277,6 @@
     "SOFR-Wiki/Thaloriański Syndykat Przestępczy.md",
     "SOFR-Wiki/Frakcja Tyrana Wojny.md",
     "SOFR-Wiki/Arcymagowie Thaloriańscy.md",
-    "SOFR-Wiki/sesja 71, 72, 73, 74.md",
-    "SOFR-Wiki/sesja 69, 70, 71.md",
-    "SOFR-Wiki/sesja 67, 68.md",
-    "SOFR-Wiki/sesja 64, 65, 66.md",
-    "SOFR-Wiki/sesja 63.md"
+    "SOFR-Wiki/sesja 71, 72, 73, 74.md"
   ]
 }
