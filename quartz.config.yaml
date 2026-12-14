@@ -5,5 +5,5 @@ configuration:
   ignorePatterns:
     - Templates
     - .obsidian
-    - SOFR-Wiki/item-card
-    - SOFR-Wiki/statblock
+    # - SOFR-Wiki/item-card
+    # - SOFR-Wiki/statblock
