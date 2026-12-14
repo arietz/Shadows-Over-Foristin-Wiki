@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SOFR-Wiki/Shepherd.md",
+                "file": "SOFR-Wiki/Flask of Life Essence.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Shepherd"
+              "title": "Flask of Life Essence"
             }
           },
           {
@@ -60,7 +60,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       },
       {
         "id": "0f2593e5c3ebd4b4",
@@ -247,15 +247,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f874ce61828efc42",
+  "active": "7c7c2a9928fc260a",
   "lastOpenFiles": [
+    "SOFR-Wiki/Mace of The Holy Alliance.md",
+    "SOFR-Wiki/Shepherd.md",
+    "Templates/Template postaci.md",
     "SOFR-Wiki/statblock",
     "Templates/gemini-code-1796650021801.md",
-    "Templates/Template postaci.md",
     "SOFR-Wiki/Strona główna.md",
     "Nazwa Miasta.md",
     "Templates/Template miejsca.md",
-    "SOFR-Wiki/Shepherd.md",
     "SOFR-Wiki/Shiver (Miasto).md",
     "SOFR-Wiki/Black Citadel.md",
     "SOFR-Wiki/Jaskinia obok Foristin.md",

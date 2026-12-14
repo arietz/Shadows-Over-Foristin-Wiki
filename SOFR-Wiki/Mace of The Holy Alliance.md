@@ -34,7 +34,7 @@ Przeszłość przedmiotu
 - Story Arc → wydarzenie
 ## Karta przedmiotu
 
-<img src="./grafika/MaceOfTheHolyAlliance.png" alt="Mace of The Holy Alliance" width="350"/>
+<img src="./item-card/MaceOfTheHolyAlliance.png" alt="Mace of The Holy Alliance" width="350"/>
 
 ## Ciekawostki
 - Broń wzorowana na Mace of Disruption z D&D 5e.
