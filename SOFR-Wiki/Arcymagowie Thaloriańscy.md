@@ -27,7 +27,7 @@
 | --- | ----------- | ---------------------------- | -------- | -------- | ----------- | --------------------------- |
 | 1.  | [[Orion]]   | Historia, zaawansowane kręgi | Człowiek | 87 lat   | 70 lat      | Martwy? od 20-15 lat        |
 | 13. | [[Xerxes]]  | Nekromancja, przyzywanie     | Człowiek | ~150 lat | 50 lat      | Wygnany 15 lat przed SOF    |
-| 3.  | [[Eldrin]]  | Magia Defensywna             | Elf      | ~750 lat | 600 lat     | Na emeryturze od 300 lat    |
+| 3.  | [[Eldrin]]  | Magia Defensywna             | Elf      | ~750 lat | 300 lat     | Na emeryturze od 300 lat    |
 | 3.  | [[Laffori]] | Magia Uroku                  | Człowiek | ~70 lat  | 40 lat      | Śmierć podczas wydarzeń SOF |
 |     |             |                              |          |          |             |                             |
 |     |             |                              |          |          |             |                             |
