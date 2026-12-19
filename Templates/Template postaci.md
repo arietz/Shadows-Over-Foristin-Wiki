@@ -12,9 +12,10 @@ frakcje:
 # Streszczenie
 Szybki i krótki opis wyglądu, zachowania i osobowości. 
 
-## Dane osobowe
+## Oś czasu
 - **Data lub rok urodzenia:** 
-- **Data śmierci:** 
+- **Data śmierci:** (jeśli jest)
+- (Inne ważne wydarzenia, np. koronowanie)
 
 ## Wygląd i osobowość
 Opis wyglądu (ubrania, włosy, akcesoria itp.) i osobowości
