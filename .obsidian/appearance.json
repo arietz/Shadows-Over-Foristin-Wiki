@@ -1,4 +1,7 @@
 {
   "showRibbon": false,
-  "cssTheme": "ITS Theme"
+  "cssTheme": "ITS Theme",
+  "enabledCssSnippets": [
+    "justify"
+  ]
 }

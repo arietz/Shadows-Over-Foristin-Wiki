@@ -32,45 +32,41 @@
             }
           },
           {
-            "id": "29d9b2972355d357",
+            "id": "91b7e6ebf14d0339",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Templates/Template minor postaci.md",
+                "file": "SOFR-Wiki/Black Citadel.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
-              "title": "Template minor postaci"
+              "title": "Black Citadel"
             }
           },
           {
-            "id": "7c7c2a9928fc260a",
+            "id": "2c18ab44cadae54a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Templates/Template major postaci.md",
+                "file": "Święta Wojna.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Template major postaci"
-            }
-          },
-          {
-            "id": "598d52c660265aae",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Templates/Template frakcji.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Template frakcji"
+              "title": "Święta Wojna"
             }
           }
         ],
@@ -136,8 +132,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "6c539f9d7292253c",
@@ -242,12 +237,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "29d9b2972355d357",
+  "active": "91b7e6ebf14d0339",
   "lastOpenFiles": [
-    "Templates/Template major postaci.md",
-    "Templates/Template frakcji.md",
-    "Templates/Template minor postaci.md",
+    "SOFR-Wiki/Wielka Wojna.md",
+    "Święta Wojna.md",
     "SOFR-Wiki/Black Citadel.md",
+    "SOFR-Wiki/Brevin Pritz.md",
+    "Untitled 1.md",
+    "Untitled.md",
+    "Templates/Template frakcji.md",
+    "Templates/Template major postaci.md",
+    "Templates/Template minor postaci.md",
     "SOFR-Wiki/Postacie/Anis.md",
     "Pasted image 20261221132849.png",
     "Grand Arbiter.md",
@@ -268,11 +268,6 @@
     "SOFR-Wiki/Jaskinia obok Foristin.md",
     "SOFR-Wiki/Posterunek Cytadeli w Haqlabjah.md",
     "SOFR-Wiki/Imperium centralne.md",
-    "Poradnik do tworzenia i edycji stron.md",
-    "Orion.md",
-    "README.md",
-    "SOFR-Wiki/Zdeformowana.md",
-    "SOFR-Wiki/Pantheon.md",
-    "SOFR-Wiki/Podwładni Chaosu.md"
+    "Poradnik do tworzenia i edycji stron.md"
   ]
 }
