@@ -4,9 +4,8 @@
 [[Ezwald]]
 [[Bóg Porządku]]
 
-## Siła szczebli
-todo
-Grand Arbiter - poziom Oriona
+## Role
+- Grand 
 Arbiter - poziom wyższy od członka fourshadowing
 Egzekutor Primus - na poziomie/minimalnie niższy Fourshadowing (przeważnie Primusy są wyspecjalizowane)
 Egzekutor Secundus - dosłownie drużyna Polaris i Sirius
