@@ -61,12 +61,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Święta Wojna.md",
+                "file": "Templates/Template frakcji.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Święta Wojna"
+              "title": "Template frakcji"
             }
           }
         ],
@@ -239,13 +239,15 @@
   },
   "active": "91b7e6ebf14d0339",
   "lastOpenFiles": [
-    "SOFR-Wiki/Wielka Wojna.md",
-    "Święta Wojna.md",
+    "Hotel Revenant.md",
     "SOFR-Wiki/Black Citadel.md",
+    "Egzekutor.md",
+    "Templates/Template frakcji.md",
+    "Święta Wojna.md",
+    "SOFR-Wiki/Wielka Wojna.md",
     "SOFR-Wiki/Brevin Pritz.md",
     "Untitled 1.md",
     "Untitled.md",
-    "Templates/Template frakcji.md",
     "Templates/Template major postaci.md",
     "Templates/Template minor postaci.md",
     "SOFR-Wiki/Postacie/Anis.md",
@@ -266,8 +268,6 @@
     "Templates/Template miejsca.md",
     "SOFR-Wiki/Shiver (Miasto).md",
     "SOFR-Wiki/Jaskinia obok Foristin.md",
-    "SOFR-Wiki/Posterunek Cytadeli w Haqlabjah.md",
-    "SOFR-Wiki/Imperium centralne.md",
-    "Poradnik do tworzenia i edycji stron.md"
+    "SOFR-Wiki/Posterunek Cytadeli w Haqlabjah.md"
   ]
 }

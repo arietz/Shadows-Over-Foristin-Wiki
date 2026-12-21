@@ -13,7 +13,7 @@ Krótki opis frakcji, itp.
 ## Charakterystyka
 - **Symbole i barwy:** (herb, strój, tatuaż, znaki rozpoznawcze)
 - **Metody działania:** (np. przekupstwo, propaganda, terror, otwarta wojna)
-- **Skala i zasoby:** (liczebność, majątek, wpływy polityczne
+- **Skala i zasoby:** (liczebność, majątek, wpływy polityczne)
 - **Cel organizacji**: 
 
 ## Lokacje
