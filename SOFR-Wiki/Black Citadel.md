@@ -23,11 +23,11 @@ Black Citadel posiada posterunki w prawie każdym większym mieście na obszarze
 Główną lokacją cytadeli jest [[Spaczona Wyrwa]] która jest całkowicie kontrolowana przez władze cytadeli. Znajduje się na niej wiele budynków w których trzymane są niebezpieczne artefakty, wyposażenie, specjalne więzienie z placówką badawczą oraz główny generator cytadeli. 
 
 ## Struktura frakcji
-Na samym szczycie hierarchii znajduję się [[Bóg Porządku]]. Mimo takiej pozycji nie jest on przywódcą organizacji, tylko jednostką która jest w stanie nakierować, sprzeciwić się lub zakwestionować decyzje faktycznego przywództwa frakcji. Przywódcami frakcji jest grupa osób określana jako [[Arbiter]]zy. Z grupy Arbiterów jeden pełni specjalną funkcję i jest w stanie unieważnić decyzje podjęte przez innych Arbiterów. Taka osoba jest określana mianem [[Grand Arbiter]]a. Grand Arbiter pełni formalną funkcję przywódcy w każdej formie władzy Cytadeli.  Mimo absolutnej władzy Grand Arbitera rzadko jest obserwowana sytuacja gdzie podejmuje on decyzje bez względu na resztę Arbiterów. 
+Na samym szczycie hierarchii znajduję się [[Bóg Porządku]]. Mimo takiej pozycji nie jest on przywódcą organizacji, tylko jednostką która jest w stanie nakierować, sprzeciwić się lub zakwestionować decyzje faktycznego przywództwa frakcji. Przywódcami frakcji jest grupa osób określana jako [[Arbiter|Arbiterzy]]. Z grupy Arbiterów jeden pełni specjalną funkcję i jest w stanie unieważnić decyzje podjęte przez innych Arbiterów. Taka osoba jest określana mianem [[Grand Arbiter|Grand Arbitera]]. Grand Arbiter pełni formalną funkcję przywódcy w każdej formie władzy Cytadeli.  Mimo absolutnej władzy Grand Arbitera rzadko jest obserwowana sytuacja gdzie podejmuje on decyzje bez względu na resztę Arbiterów. 
 
 Drugą najwyższą rangą po Arbiterach są egzekutorzy. W przeciwieństwie do Arbiterów, których awans do swojej rangi jest owiany całkowitą tajemnicą, do rangi egzekutora można wspiąć się poprzez zwyczajny awans szczeblowy. Egzekutorzy dzielą się na klasy określane jako: Primus (najwyższa), Secundus, Tertius, Quartus (najniższa). Egzekutorzy klasy Quartus są często określani jako pre-egzekturzy, a egzekutorzy klasy Primus są często określani mianem Wicearbiterów. 
 
-Po egzekutorach najwyższą rangą  są dowódcy garnizonowi, którzy prawie zawsze pełnią funkcje przywódczą w posterunkach cytadeli. Za dowódcę garnizonowego uznaje się także Grand Arbitera, który pełni tą funkcje w kontekście głównej siedziby cytadeli na Spaczonej Wyrwie. Dalszy podział rangowy jest identyczny do standardowego podziału w jednostkach militarnych [[Imperium centralne]]go.
+Po egzekutorach najwyższą rangą  są dowódcy garnizonowi, którzy prawie zawsze pełnią funkcje przywódczą w posterunkach cytadeli. Za dowódcę garnizonowego uznaje się także Grand Arbitera, który pełni tą funkcje w kontekście głównej siedziby cytadeli na Spaczonej Wyrwie. Dalszy podział rangowy jest identyczny do standardowego podziału w jednostkach militarnych [[Imperium centralne|Imperium centralnego]].
 
 ## Stanowiska
 Opis wybranych stanowisk, i średniej siły osób na tych stanowiskach w przypadku militarnym, np.
@@ -39,6 +39,7 @@ Opis wybranych stanowisk, i średniej siły osób na tych stanowiskach w przypad
 - [[Great Equalizer]] (faktyczne imię nieznane) - [[Arbiter]] odpowiedzialny za operacje specjalne
 - [[Ezwald|Kapelan Ezwald]] - [[Arbiter]] odpowiedzialny za rytuały, obserwacje wydarzeń poza wymiarowych oraz indentyfikację niebezpiecznych przedmiotów magicznych
 - [[Yharim]] - [[Egzekutor]] klasy Primus powiązany z rozwiązaniem sytuacji w [[Hotel Revenant|Hotelu Rev]]
+- [[Artabanos]] - [[Egzekutor]] klasy Secundus który jest w ślepej pogoni za [[Xerxes|Xerxesem]]
 
 ## Stosunki
 - **Frakcja B**: stosunek frakcji A do frakcji B
